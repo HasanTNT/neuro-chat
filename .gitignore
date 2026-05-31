@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+sessions/
+best_model.npz
+learned.json
+stats.json
+*.log
